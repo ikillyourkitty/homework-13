@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SVG: фігури 2×2 (БЕМ)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="page">
+    <header class="page__header">
+        <h1 class="page__title">SVG базові фігури + CSS-анімація</h1>
+        <p class="page__subtitle">Чотири фігури розміщені квадратом 2×2: квадрат, прямокутник, коло та еліпс.</p>
+    </header>
+    <main class="stage">
+        <svg class="stage__svg" viewBox="0 0 400 400" aria-labelledby="svg-title svg-desc">
+            <title id="svg-title">Демонстрація SVG фігур 2×2</title>
+            <desc id="svg-desc">Квадрат, прямокутник, коло та еліпс, розташовані у два ряди по дві фігури.</desc>
+            <rect class="figure figure--square" x="40" y="40" width="120" height="120" rx="10" ry="10" />
+            <rect class="figure figure--rect" x="220" y="40" width="140" height="100" rx="15" ry="15" />
+            <circle class="figure figure--circle figure--animate" cx="100" cy="280" r="60" />
+            <ellipse class="figure figure--ellipse" cx="290" cy="280" rx="80" ry="55" />
+        </svg>
+    </main>
+</body>
+
+</html>
